@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aumenta sueldo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <section id="empleadoForm" class="empleado_Form">
+        <h3>Datos del Empleado</h3>
+        <input type="text" id="empleadoForm_InCedula" placeholder="Cedula">
+        <input type="text" id="empleadoForm_InSueldoAc" placeholder="Sueldo Actual">
+        <input type="text" id="empleadoForm_InTipo" placeholder="Tipo(1: Obrero, 2: administrativo)">
+        <button id="empleadoForm_BtProcesar">Procesar</button>
+    </section>
+
+    <section id="mainForm" class="main_Form">
+        <h3> Informacion de la Empresa</h3>
+        <div id="mainForm_salida"></div>
+    </section>
+    <script type="module">
+    import Cl_principal from "./dist/principal.js";
+    new Cl_principal();
+    </script>
+
+</body>
+</html>
